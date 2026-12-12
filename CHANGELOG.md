@@ -1,0 +1,19 @@
+# Changelog
+
+## Unreleased
+
+|         | Fabric |
+|---------|--------|
+| 26.4    | Yes    |
+
+### Changed
+- Updated to Minecraft 26.4
+- Updated the mod icon
+
+## 1.0.0 - 2026-10-13
+
+|         | Fabric |
+|---------|--------|
+| 26.3    | Yes    |
+
+- Initial release
