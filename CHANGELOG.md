@@ -9,7 +9,7 @@
 | 26.4    | Yes    |
 
 ### Added
-- Added a hotkey (`-` by default) that switches the Shader Max Framerate between off and the last used value
+- Added a hotkey (default: **minus key** `-`) that switches the Shader Max Framerate between off and the last used value
 
 ## 1.1.0 - 2026-12-12
 
