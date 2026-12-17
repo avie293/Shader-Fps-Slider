@@ -10,6 +10,7 @@ import java.util.Properties;
 import net.fabricmc.loader.api.FabricLoader;
 
 import net.minecraft.network.chat.Component;
+import net.minecraft.util.Util;
 
 public final class ShaderFpsConfig {
 	public static final int OFF = 0;
@@ -19,8 +20,11 @@ public final class ShaderFpsConfig {
 	public static final int DEFAULT = 60;
 
 	private static final String KEY = "shaderFramerateLimit";
+	private static final String LAST_KEY = "lastShaderFramerateLimit";
 
 	private static volatile int limit = DEFAULT;
+	// The value the hotkey switches back to after turning the limit off.
+	private static volatile int lastLimit = DEFAULT;
 
 	private ShaderFpsConfig() {
 	}
@@ -35,6 +39,15 @@ public final class ShaderFpsConfig {
 
 	public static void setLimit(int value) {
 		limit = sanitize(value);
+		if (limit != OFF) {
+			lastLimit = limit;
+		}
+	}
+
+	public static int toggle() {
+		limit = limit == OFF ? lastLimit : OFF;
+		Util.ioPool().execute(ShaderFpsConfig::save);
+		return limit;
 	}
 
 	private static int sanitize(int value) {
@@ -53,21 +66,28 @@ public final class ShaderFpsConfig {
 		Properties props = new Properties();
 		try (Reader reader = Files.newBufferedReader(path)) {
 			props.load(reader);
-			limit = sanitize(Integer.parseInt(props.getProperty(KEY, String.valueOf(DEFAULT)).trim()));
+			setLimit(Integer.parseInt(props.getProperty(KEY, String.valueOf(DEFAULT)).trim()));
+			if (limit == OFF) {
+				int last = sanitize(Integer.parseInt(props.getProperty(LAST_KEY, String.valueOf(DEFAULT)).trim()));
+				lastLimit = last == OFF ? DEFAULT : last;
+			}
 		} catch (IOException | NumberFormatException e) {
 			ShaderFpsSlider.LOGGER.warn("Could not read {}, using defaults", path, e);
 			limit = DEFAULT;
+			lastLimit = DEFAULT;
 		}
 	}
 
-	public static void save() {
+	public static synchronized void save() {
 		Path path = path();
 		Properties props = new Properties();
 		props.setProperty(KEY, String.valueOf(limit));
+		props.setProperty(LAST_KEY, String.valueOf(lastLimit));
 		try {
 			Files.createDirectories(path.getParent());
 			try (Writer writer = Files.newBufferedWriter(path)) {
-				props.store(writer, "Max framerate while an Iris shader pack is active. 0 = off (use normal Max Framerate), 10-250, 260 = unlimited");
+				props.store(writer, "Max framerate while an Iris shader pack is active. 0 = off (use normal Max Framerate), 10-250, 260 = unlimited."
+					+ " The toggle hotkey switches between off and the last used value");
 			}
 		} catch (IOException e) {
 			ShaderFpsSlider.LOGGER.error("Could not save {}", path, e);

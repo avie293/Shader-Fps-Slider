@@ -4,7 +4,9 @@
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"FramerateLimitTrackerMixin",
-		"IrisConfigMixin"
+		"IrisConfigMixin",
+		"MinecraftMixin",
+		"OptionsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
