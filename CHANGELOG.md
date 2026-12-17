@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.2.0+26.4 - 2026-12-17
+
+|         | Fabric |
+|---------|--------|
+| 26.4    | Yes    |
+
 ### Added
 - Added a hotkey (`-` by default) that switches the Shader Max Framerate between off and the last used value
 
