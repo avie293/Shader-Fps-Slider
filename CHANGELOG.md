@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 1.3.0+26.4 - 2026-12-18
+
+|         | Fabric |
+|---------|--------|
+| 26.4    | Yes    |
+
 ### Added
 - Added an FPS Limit line to the Iris section of the F3 debug screen
 - Added translations for the hotkey name in the Controls settings
