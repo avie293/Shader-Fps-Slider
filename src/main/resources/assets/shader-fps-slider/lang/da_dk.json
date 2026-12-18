@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Højeste framerate (shaders)",
 	"shader-fps-slider.option.limit.tooltip": "Højeste framerate, mens en Iris-shaderpakke er aktiv. Uden shaders gælder den normale højeste framerate.\n\nFra: brug altid den normale højeste framerate.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Slå højeste framerate (shaders) til/fra",
 	"shader-fps-slider.option.off": "Fra"
 }

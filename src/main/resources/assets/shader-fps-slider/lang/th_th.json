@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "อัตราเฟรมสูงสุดเมื่อใช้เชดเดอร์",
 	"shader-fps-slider.option.limit.tooltip": "อัตราเฟรมสูงสุดที่ใช้ขณะเปิดใช้งานแพ็กเชดเดอร์ของ Iris หากไม่ใช้เชดเดอร์ จะใช้อัตราเฟรมสูงสุดตามปกติ\n\nปิด: ใช้อัตราเฟรมสูงสุดตามปกติเสมอ",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "เปิด/ปิดอัตราเฟรมสูงสุดเมื่อใช้เชดเดอร์",
 	"shader-fps-slider.option.off": "ปิด"
 }

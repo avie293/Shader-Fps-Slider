@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Varjutajate maksimaalne kaadrisagedus",
 	"shader-fps-slider.option.limit.tooltip": "Suurim kaadrisagedus, kui Irise varjutajapakk on aktiivne. Ilma varjutajateta kehtib tavaline maksimaalne kaadrisagedus.\n\nVäljas: kasuta alati tavalist maksimaalset kaadrisagedust.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Lülita varjutajate maksimaalne kaadrisagedus sisse/välja",
 	"shader-fps-slider.option.off": "Väljas"
 }

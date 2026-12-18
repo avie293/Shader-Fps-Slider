@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Кадри в секунда (шейдъри)",
 	"shader-fps-slider.option.limit.tooltip": "Максимален брой кадри в секунда, докато е активен пакет шейдъри на Iris. Без шейдъри важи обичайната настройка.\n\nИзкл.: винаги използвай обичайната настройка за кадри в секунда.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Превключване на кадри в секунда (шейдъри)",
 	"shader-fps-slider.option.off": "Изкл."
 }

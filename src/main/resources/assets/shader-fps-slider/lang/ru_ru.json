@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Частота кадров (шейдеры)",
 	"shader-fps-slider.option.limit.tooltip": "Максимальная частота кадров, пока активен пакет шейдеров Iris. Без шейдеров действует обычная настройка частоты кадров.\n\nВыкл: всегда использовать обычную частоту кадров.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Вкл./выкл. частоту кадров (шейдеры)",
 	"shader-fps-slider.option.off": "Выкл"
 }
