@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "シェーダー時の最大フレームレート",
 	"shader-fps-slider.option.limit.tooltip": "Iris のシェーダーパックが有効なときに使用する最大フレームレートです。シェーダーを使っていないときは通常の最大フレームレートが適用されます。\n\nオフ: 常に通常の最大フレームレートを使用します。",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "シェーダー時の最大フレームレートの切り替え",
 	"shader-fps-slider.option.off": "オフ"
 }

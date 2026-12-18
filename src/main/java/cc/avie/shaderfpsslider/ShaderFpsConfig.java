@@ -44,10 +44,9 @@ public final class ShaderFpsConfig {
 		}
 	}
 
-	public static int toggle() {
+	public static void toggle() {
 		limit = limit == OFF ? lastLimit : OFF;
 		Util.ioPool().execute(ShaderFpsConfig::save);
-		return limit;
 	}
 
 	private static int sanitize(int value) {
@@ -102,6 +101,14 @@ public final class ShaderFpsConfig {
 			return Component.translatable("options.framerateLimit.max");
 		}
 		return Component.translatable("options.framerate", value);
+	}
+
+	public static String debugText() {
+		int value = limit;
+		if (value <= OFF) {
+			return "(off)";
+		}
+		return (value >= UNLIMITED ? "unlimited" : String.valueOf(value)) + " (on)";
 	}
 
 	public static String describe(int value) {

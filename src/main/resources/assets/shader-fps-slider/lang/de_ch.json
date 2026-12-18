@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Shader-Max. Bildrate",
 	"shader-fps-slider.option.limit.tooltip": "Maximali Bildrate, solang es Iris-Shaderpack aktiv isch. Ohni Shader gilt di normali max. Bildrate.\n\nUs: immer di normali max. Bildrate verwände.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Shader-Max. Bildrate umschalten",
 	"shader-fps-slider.option.off": "Us"
 }

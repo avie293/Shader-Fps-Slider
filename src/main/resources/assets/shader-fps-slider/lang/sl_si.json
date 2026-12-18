@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Maksimalen FPS (senčilniki)",
 	"shader-fps-slider.option.limit.tooltip": "Največja hitrost sličic, ko je aktiven paket senčilnikov Iris. Brez senčilnikov velja običajni maksimalni FPS.\n\nIzklopljeno: vedno uporabi običajni maksimalni FPS.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Preklopi maksimalen FPS (senčilniki)",
 	"shader-fps-slider.option.off": "Izklopljeno"
 }
