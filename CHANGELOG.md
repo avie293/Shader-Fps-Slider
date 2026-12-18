@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+- Added an FPS Limit line to the Iris section of the F3 debug screen
+
+### Removed
+- Removed the message above the hotbar when using the hotkey, the F3 debug screen shows the state instead
+
 ## 1.2.0+26.4 - 2026-12-17
 
 |         | Fabric |

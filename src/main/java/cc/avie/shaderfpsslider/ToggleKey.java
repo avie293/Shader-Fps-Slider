@@ -3,8 +3,6 @@ package cc.avie.shaderfpsslider;
 import com.mojang.blaze3d.platform.InputConstants;
 
 import net.minecraft.client.KeyMapping;
-import net.minecraft.client.Minecraft;
-import net.minecraft.network.chat.Component;
 
 public final class ToggleKey {
 	public static final KeyMapping KEY = new KeyMapping(
@@ -16,11 +14,9 @@ public final class ToggleKey {
 	private ToggleKey() {
 	}
 
-	public static void handle(Minecraft minecraft) {
+	public static void handle() {
 		while (KEY.consumeClick()) {
-			int limit = ShaderFpsConfig.toggle();
-			minecraft.gui.hud.setOverlayMessage(
-				Component.translatable("shader-fps-slider.toggled", ShaderFpsConfig.format(limit)), false);
+			ShaderFpsConfig.toggle();
 		}
 	}
 }
