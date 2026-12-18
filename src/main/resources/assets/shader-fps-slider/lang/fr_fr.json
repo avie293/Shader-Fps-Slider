@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "FPS max (shaders)",
 	"shader-fps-slider.option.limit.tooltip": "Fréquence d'images maximale utilisée lorsqu'un pack de shaders Iris est actif. Sans shaders, le réglage FPS max normal s'applique.\n\nDésactivé : toujours utiliser le réglage FPS max normal.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Activer/désactiver les FPS max (shaders)",
 	"shader-fps-slider.option.off": "Désactivé"
 }

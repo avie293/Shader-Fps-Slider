@@ -5,6 +5,7 @@
 	"client": [
 		"FramerateLimitTrackerMixin",
 		"IrisConfigMixin",
+		"IrisDebugEntryMixin",
 		"MinecraftMixin",
 		"OptionsMixin"
 	],

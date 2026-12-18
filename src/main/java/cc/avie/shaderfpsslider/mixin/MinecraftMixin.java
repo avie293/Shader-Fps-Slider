@@ -13,6 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public class MinecraftMixin {
 	@Inject(method = "handleKeybinds", at = @At("HEAD"))
 	private void shader_fps_slider$handleToggleKey(CallbackInfo ci) {
-		ToggleKey.handle((Minecraft) (Object) this);
+		ToggleKey.handle();
 	}
 }

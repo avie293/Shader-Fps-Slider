@@ -1,5 +1,7 @@
 {
 	"shader-fps-slider.option.limit": "Varjostimien maksimikuvataajuus",
 	"shader-fps-slider.option.limit.tooltip": "Suurin kuvataajuus, kun Iris-varjostinpaketti on käytössä. Ilman varjostimia käytetään normaalia maksimikuvataajuutta.\n\nPois: käytä aina normaalia maksimikuvataajuutta.",
+	"key.category.shader-fps-slider.main": "Shader Fps Slider",
+	"key.shader-fps-slider.toggle": "Varjostimien maksimikuvataajuus päälle/pois",
 	"shader-fps-slider.option.off": "Pois"
 }
